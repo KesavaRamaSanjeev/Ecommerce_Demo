@@ -1,0 +1,396 @@
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.sidebar {
+  position: relative;
+  width: 250px;
+  padding: 24px 18px;
+  background: #ffffff;
+  border-right: 1px solid #dbe3ef;
+}
+
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dbe3ef;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #173a63;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.brand-block h1 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.brand-block p {
+  margin: 2px 0 0;
+  color: #5f6b7e;
+  font-size: 0.92rem;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 10px;
+}
+
+.nav-button {
+  width: 100%;
+  padding: 16px 18px;
+  border: 2px solid #2f5d8a;
+  border-radius: 14px;
+  background: #7ec8f5;
+  color: #10243e;
+  text-align: left;
+  font-weight: 700;
+  font-size: 1rem;
+  box-shadow: 0 6px 0 #2f5d8a;
+  cursor: pointer;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background 120ms ease;
+}
+
+.nav-button.active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #2f5d8a;
+}
+
+.nav-button:hover {
+  background: #6ebded;
+}
+
+.sidebar-note {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #f7f9fc;
+  border: 1px solid #dbe3ef;
+}
+
+.sidebar-note strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.sidebar-note p {
+  margin: 0;
+  color: #5f6b7e;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.sidebar-resizer {
+  position: absolute;
+  top: 0;
+  right: -5px;
+  width: 10px;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  cursor: col-resize;
+  background: transparent;
+}
+
+.sidebar-resizer::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  width: 4px;
+  height: 48px;
+  border-radius: 999px;
+  background: #c4cfde;
+  transform: translateY(-50%);
+  opacity: 0.7;
+}
+
+.sidebar-resizer:hover::after {
+  background: #8da4bc;
+}
+
+.content {
+  flex: 1;
+  padding: 28px;
+}
+
+.content-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.page-kicker {
+  margin: 0 0 6px;
+  color: #5f6b7e;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.content-header h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.page-description {
+  max-width: 56ch;
+  margin: 8px 0 0;
+  color: #5f6b7e;
+  line-height: 1.6;
+}
+
+.page-badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e4f82;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.page-card {
+  padding: 20px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #dbe3ef;
+  box-shadow: 0 8px 24px rgba(23, 32, 51, 0.05);
+}
+
+.page-shell {
+  display: grid;
+  gap: 16px;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.section-kicker,
+.entity-label,
+.metric-label,
+.aside-kicker {
+  margin: 0;
+  color: #5f6b7e;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e4f82;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.form-card {
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #dbe3ef;
+  background: #f9fbfe;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field span {
+  color: #24324a;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd6e4;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #10243e;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid #9ecbf0;
+  outline-offset: 1px;
+}
+
+.field-wide {
+  grid-column: 1 / -1;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.form-note {
+  margin: 0;
+  color: #5f6b7e;
+}
+
+.primary-button,
+.ghost-button {
+  border: 0;
+  cursor: pointer;
+}
+
+.primary-button {
+  padding: 12px 16px;
+  border: 2px solid #2f5d8a;
+  border-radius: 14px;
+  background: #7ec8f5;
+  color: #10243e;
+  font-weight: 700;
+  box-shadow: 0 6px 0 #2f5d8a;
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease,
+    background 120ms ease;
+}
+
+.ghost-button {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #eef4fb;
+  color: #32506f;
+}
+
+.primary-button:hover {
+  background: #6ebded;
+}
+
+.primary-button:active,
+.nav-button:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #2f5d8a;
+}
+
+.entity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.entity-card {
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #dbe3ef;
+  background: #ffffff;
+}
+
+.entity-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.entity-card h4 {
+  margin: 4px 0 0;
+  font-size: 1rem;
+}
+
+.entity-details {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+  color: #5f6b7e;
+}
+
+.product-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.product-price strong {
+  font-size: 1.2rem;
+}
+
+.status-row {
+  margin-top: 12px;
+}
+
+.status-pill.status-pending,
+.status-pill.status-packing,
+.status-pill.status-shipped,
+.status-pill.status-delivered {
+  color: #1e4f82;
+  background: #dbeafe;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .sidebar-resizer {
+    display: none;
+  }
+
+  .content {
+    padding: 18px;
+  }
+
+  .form-grid,
+  .entity-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .content-header {
+    flex-direction: column;
+  }
+
+  .content-header h2 {
+    font-size: 1.6rem;
+  }
+}
